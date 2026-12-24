@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 138,
+  "versionName": "1.2.138",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "App Share fixed: Permanent latest download link, direct WhatsApp member invite & APK share added!",
+  "notes": "Update build.yml",
   "force": false
 }
