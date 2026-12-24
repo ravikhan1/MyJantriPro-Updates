@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "WhatsApp paste (01=75#, 04(310), direct Type Here) fixed!",
+  "notes": "App Share fixed: Permanent latest download link, direct WhatsApp member invite & APK share added!",
   "force": false
 }
