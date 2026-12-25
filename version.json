@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "1.2.140",
+  "versionCode": 141,
+  "versionName": "1.2.141",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create JantriBreaker.kt",
+  "notes": "Update MainActivity.kt",
   "force": true
 }
