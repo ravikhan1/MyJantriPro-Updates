@@ -1,7 +1,7 @@
 {
-  "versionCode": 148,
-  "versionName": "1.2.148",
+  "versionCode": 149,
+  "versionName": "1.2.149",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update MasterSheetActivity.kt",
+  "notes": "Update AndroidManifest.xml",
   "force": true
 }
