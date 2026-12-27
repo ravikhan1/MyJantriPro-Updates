@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "1.2.156",
+  "versionCode": 157,
+  "versionName": "1.2.157",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update AndroidManifest.xml",
+  "notes": "Update ic_launcher_foreground.xml",
   "force": true
 }
