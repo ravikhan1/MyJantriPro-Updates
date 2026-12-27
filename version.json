@@ -1,7 +1,7 @@
 {
-  "versionCode": 163,
-  "versionName": "1.2.163",
+  "versionCode": 164,
+  "versionName": "1.2.164",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update AppSharer.kt",
+  "notes": "Update AppUpdater.kt",
   "force": true
 }
