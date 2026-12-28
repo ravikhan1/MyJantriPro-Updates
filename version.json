@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "1.2.170",
+  "versionCode": 171,
+  "versionName": "1.2.171",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update EntryPanelActivity.kt",
+  "notes": "Create AdminPanelActivity.kt",
   "force": true
 }
