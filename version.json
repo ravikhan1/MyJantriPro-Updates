@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "1.2.165",
+  "versionCode": 166,
+  "versionName": "1.2.166",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create AuthActivity.kt",
+  "notes": "Update AndroidManifest.xml",
   "force": true
 }
