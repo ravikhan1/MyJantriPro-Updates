@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "1.2.172",
+  "versionCode": 173,
+  "versionName": "1.2.173",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update MainActivity.kt",
+  "notes": "Update AndroidManifest.xml",
   "force": true
 }
