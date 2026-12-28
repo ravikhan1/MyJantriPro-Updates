@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "1.2.169",
+  "versionCode": 170,
+  "versionName": "1.2.170",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create CloudSync.kt",
+  "notes": "Update EntryPanelActivity.kt",
   "force": true
 }
