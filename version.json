@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "1.2.173",
+  "versionCode": 174,
+  "versionName": "1.2.174",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update AndroidManifest.xml",
+  "notes": "Update CloudSync.kt",
   "force": true
 }
