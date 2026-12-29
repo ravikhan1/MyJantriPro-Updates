@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "1.2.176",
+  "versionCode": 177,
+  "versionName": "1.2.177",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create RechargeActivity.kt",
+  "notes": "Update AdminPanelActivity.kt",
   "force": true
 }
