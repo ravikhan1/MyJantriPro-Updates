@@ -1,7 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "1.2.191",
+  "versionCode": 192,
+  "versionName": "1.2.192",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update MasterSheetActivity.kt",
+  "notes": "Update WhatsappParser.kt",
   "force": true
 }
