@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "1.2.185",
+  "versionCode": 186,
+  "versionName": "1.2.186",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create FloatingWindowService.kt",
+  "notes": "Update EntryPanelActivity.kt",
   "force": true
 }
