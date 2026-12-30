@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "1.2.184",
+  "versionCode": 185,
+  "versionName": "1.2.185",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update WhatsappParser.kt",
+  "notes": "Create FloatingWindowService.kt",
   "force": true
 }
