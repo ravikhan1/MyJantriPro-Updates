@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "1.2.190",
+  "versionCode": 191,
+  "versionName": "1.2.191",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update JantriEngine.kt",
+  "notes": "Update MasterSheetActivity.kt",
   "force": true
 }
