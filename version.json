@@ -1,7 +1,7 @@
 {
-  "versionCode": 186,
-  "versionName": "1.2.186",
+  "versionCode": 187,
+  "versionName": "1.2.187",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update EntryPanelActivity.kt",
+  "notes": "Update CloudSync.kt",
   "force": true
 }
