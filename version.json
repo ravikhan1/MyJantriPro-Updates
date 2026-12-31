@@ -1,6 +1,6 @@
 {
-  "versionCode": 200,
-  "versionName": "1.2.200",
+  "versionCode": 201,
+  "versionName": "1.2.201",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
   "notes": "Update MainActivity.kt",
   "force": true
