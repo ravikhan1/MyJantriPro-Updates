@@ -1,7 +1,7 @@
 {
-  "versionCode": 202,
-  "versionName": "1.2.202",
+  "versionCode": 203,
+  "versionName": "1.2.203",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update EntryPanelActivity.kt",
+  "notes": "Update WhatsappParser.kt",
   "force": true
 }
