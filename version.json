@@ -1,7 +1,7 @@
 {
-  "versionCode": 203,
-  "versionName": "1.2.203",
+  "versionCode": 204,
+  "versionName": "1.2.204",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Update WhatsappParser.kt",
+  "notes": "Create proguard-rules.pro",
   "force": true
 }
