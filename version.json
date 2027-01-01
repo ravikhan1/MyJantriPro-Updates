@@ -1,7 +1,7 @@
 {
-  "versionCode": 204,
-  "versionName": "1.2.204",
+  "versionCode": 205,
+  "versionName": "1.2.205",
   "apkUrl": "https://github.com/ravikhan1/MyJantriPro-Updates/releases/latest/download/MyJantriPro.apk",
-  "notes": "Create proguard-rules.pro",
+  "notes": "Update build.gradle.kts",
   "force": true
 }
